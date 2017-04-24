@@ -1,8 +1,7 @@
 # PB138 Inventory Management System
 
+## [Project Description](https://github.com/mschvarc/PB138-Inventory-Management/wiki/Project-Description)
 
-## Project Description
+## [Project Documentation](https://github.com/mschvarc/PB138-Inventory-Management/wiki/Project-Documentation)
 
-## Project Documentation
-
-## Assigned Responsibilities
+## [Assigned Responsibilities](https://github.com/mschvarc/PB138-Inventory-Management/wiki/Assigned-Responsibilities)
