@@ -1,11 +1,15 @@
-#Assigned Responsibilities:
+# Assigned Responsibilities:
 
 
 ## Jan Čech:
-* TBD
+* XML Importer
+* XML Exporter
+* Object Services
 
 ## Markéta Elederová:
-* TBD
+* XML Schema
+* XML Validator
+* Sales Overview Provider
 
 ## Dominik Gmiterko:
 * Web
