@@ -17,6 +17,7 @@
 
 
 ## Martin Schvarcbacher:
+* Team leader
 * Data Access Layer
 * SOAP API
 
