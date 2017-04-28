@@ -5,3 +5,5 @@
 ## [Project Documentation](https://github.com/mschvarc/PB138-Inventory-Management/wiki/Project-Documentation)
 
 ## [Assigned Responsibilities](https://github.com/mschvarc/PB138-Inventory-Management/wiki/Assigned-Responsibilities)
+
+## [Development Environment Setup](https://github.com/mschvarc/PB138-Inventory-Management/wiki/DevEnv-Setup)
