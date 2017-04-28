@@ -9,4 +9,5 @@ Project uses Hibernate Metamodel. To support this in IDEA follow these steps:
 7. Production sources: target\generated-sources\annotations  (On Linux use forward slash /)
 8. Test sources: target\generated-sources\annotations (On Linux use forward slash /)
 9. Apply. Do **not** specify Processor FQ Name
-![Usage image](images/ideaAnnotations.png)
+
+![](http://i.imgur.com/EZS2zw4.png)
