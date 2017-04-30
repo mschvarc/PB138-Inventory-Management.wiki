@@ -7,7 +7,7 @@
 * Object Services + Facades
 
 ## Markéta Elederová:
-* XML Schema
+* XML Schemas
 * XML Validator
 * Sales Overview Provider
 
