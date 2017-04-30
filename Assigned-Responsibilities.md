@@ -4,7 +4,7 @@
 ## Jan Čech:
 * XML Importer
 * XML Exporter
-* Object Services
+* Object Services + Facades
 
 ## Markéta Elederová:
 * XML Schema
@@ -12,8 +12,8 @@
 * Sales Overview Provider
 
 ## Dominik Gmiterko:
-* Web
-* Web API
+* Web (Angular.js + Spring Boot)
+* SOAP API
 
 
 ## Martin Schvarcbacher:
