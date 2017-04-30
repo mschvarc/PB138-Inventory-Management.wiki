@@ -13,13 +13,13 @@
 
 ## Dominik Gmiterko:
 * Web (Angular.js + Spring Boot)
-* SOAP API
+* SOAP API (JAX-WS)
 
 
 ## Martin Schvarcbacher:
 * Team leader
-* Data Access Layer
-* SOAP API
+* Data Access Layer (Hibernate5 + Spring DI)
+* SOAP API (JAX-WS)
 
 
 
