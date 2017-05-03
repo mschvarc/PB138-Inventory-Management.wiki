@@ -1,6 +1,6 @@
 ```xml
 <root> (may not be even there, shipments or sales would be root then - TBD)
-  <shipments> OR <sales> (always only one in file)
+  <shipments> XOR <sales> (always only one in file)
     <item> (0...n items)
       <ean>EAN</ean> (required, number)
       <name>NAME</name> (required, string)
