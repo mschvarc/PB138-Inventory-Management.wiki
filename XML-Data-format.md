@@ -11,12 +11,10 @@
         <description>DESCRIPTION</description> (required, string)
       </category>
       <amount>AMOUNT</amount> (required, int, how much was actually shiped / sold)
-      <date>
-        <year></year> (required, int)
-        <month></month> (required, int, 1-12)
-        <day></day> (required, int, 1-31)
-      </date> 
+      <date>DATE</date> (required, xs:date)
     </item>
   </shipments>
 </root>
 ```
+
+all the strings should be longer than 0, integers greater than 0
