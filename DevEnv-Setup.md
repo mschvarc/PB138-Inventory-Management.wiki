@@ -7,7 +7,7 @@ Project uses Hibernate Metamodel. To support this in IDEA follow these steps:
 5. Obtain processors from project classpath
 6. Select: Module content root
 7. Production sources: target\generated-sources\annotations  (On Linux use forward slash /)
-8. Test sources: target\generated-test-sources\annotations (On Linux use forward slash /)
+8. Test sources: target\generated-test-sources\test-annotations (On Linux use forward slash /)
 9. Apply. Do **not** specify Processor FQ Name
 
 ![](http://i.imgur.com/EZS2zw4.png)
