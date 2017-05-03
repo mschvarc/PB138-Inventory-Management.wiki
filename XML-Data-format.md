@@ -17,4 +17,4 @@
 </root>
 ```
 
-all the strings should be longer than 0, integers greater than 0
+all the strings must be longer than 0, integers greater than 0
