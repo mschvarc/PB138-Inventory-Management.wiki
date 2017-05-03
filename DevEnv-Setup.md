@@ -9,5 +9,6 @@ Project uses Hibernate Metamodel. To support this in IDEA follow these steps:
 7. Production sources: target\generated-sources\annotations  (On Linux use forward slash /)
 8. Test sources: target\generated-test-sources\test-annotations (On Linux use forward slash /)
 9. Apply. Do **not** specify Processor FQ Name
+10. If you are still getting errors, go to IDEA Settings > Build, Execution, Deployment > Compiler > Uncheck 'Clear output directory on rebuild' 
 
 ![](http://i.imgur.com/EZS2zw4.png)
