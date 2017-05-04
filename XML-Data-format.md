@@ -1,20 +1,34 @@
+Shipments and sales - sales will be same except for sales as root and sale as the element under the root
 ```xml
-<root> (may not be even there, shipments or sales would be root then - TBD)
-  <shipments> XOR <sales> (always only one in file)
-    <item> (0...n items)
-      <ean>EAN</ean> (required, number)
-      <name>NAME</name> (required, string)
-      <alertThreshold>THRESHOLD</alertThreshold> (optional, number)
-      <unit>UNIT</unit> (required, string)
-      <category>
-        <name>NAME</name> (required, string)
-        <description>DESCRIPTION</description> (required, string)
-      </category>
-      <amount>AMOUNT</amount> (required, int, how much was actually shiped / sold)
-      <date>DATE</date> (required, xs:date)
-    </item>
-  </shipments>
-</root>
+<?xml version="1.0" encoding="utf-8"?>
+<shipments> (root)
+	<shipment> (0...n)
+		<itemEan>EAN</itemEan> (required, positive int)
+		<amount>AMOUNT</amount> (required, positive int)
+		<date>DATE</date> (required, date)
+	<shipment>
+</shipments>
 ```
 
-all the strings must be longer than 0, integers greater than 0
+Categories
+
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<catagories> (root)
+	<category> (0...n)
+		<name>NAME</name> (required, string, length > 0)
+		<description>DESC</description> (optional, string, length > 0)
+	<category>
+</catagories>
+```
+
+Items
+<?xml version="1.0" encoding="utf-8"?>
+<items> (may not be even there, shipments or sales would be root then - TBD) 
+    <item> (0...n items)
+      <ean>EAN</ean> (required, positive int)
+      <name>NAME</name> (required, string, length > 0)
+      <alertThreshold>THRESHOLD</alertThreshold> (optional, positive int)
+      <unit>UNIT</unit> (required, string, length > 0)
+    </item>
+</items>
