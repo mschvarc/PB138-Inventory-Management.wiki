@@ -21,7 +21,7 @@ Categories
 	<category>
 </catagories>
 ```
-
+```xml
 Items
 <?xml version="1.0" encoding="utf-8"?>
 <items> (may not be even there, shipments or sales would be root then - TBD) 
@@ -32,3 +32,4 @@ Items
       <unit>UNIT</unit> (required, string, length > 0)
     </item>
 </items>
+```
