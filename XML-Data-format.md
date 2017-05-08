@@ -1,3 +1,5 @@
+This document provides an overview of XML schemas used. This document is for illustrational purposes only, actual schemas are located in backend/resources/xml_schema.
+
 Shipments and sales - sales will be same except for sales as root and sale as the element under the root
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
