@@ -9,11 +9,11 @@
 ## Markéta Elederová:
 * XML Schemas
 * XML Validator
-* Sales Overview Provider
+* Sales Overview Provider + XML Overview Exporter
 
 ## Dominik Gmiterko:
 * Web (Angular.js + Spring Boot)
-* SOAP API for Web
+* SOAP API Web processing (Angular.js)
 
 
 ## Martin Schvarcbacher:
