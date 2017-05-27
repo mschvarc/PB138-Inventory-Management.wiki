@@ -1,7 +1,7 @@
 To deploy this project using IDEA Pro follow these steps:
 1. Download [Apache Tomcat Core ZIP](http://tomcat.apache.org/download-90.cgi)
 2. Extract the ZIP
-3. Enable 'Tomcat and TomEE Integration' plugin support and resart
+3. Enable 'Tomcat and TomEE Integration' plugin support and resart IDEA
 4. Run/Debug Configuration > Tomcat Server, point to extracted ZIP directory
 5. Run/Debug Configuration > Deployment: Artifact: inventory-management-web:war (do not use exploded deployment)
 6. Run/Debug Configuration > After launch: http://localhost:8080/
