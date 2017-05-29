@@ -12,7 +12,7 @@ To deploy this project using IDEA Pro follow these steps:
 Manual deployment:
 1. Download [Apache Tomcat Core ZIP](http://tomcat.apache.org/download-90.cgi)
 2. Extract the ZIP
-3. mvn clean install
+3. Run `mvn clean install` on PB138-Inventory-Management
 4. Copy web/target/inventory-management-web.war to Tomcat/webapps
 5. Start Tomcat (tomcat/bin/startup)
 6. Open http://localhost:8080/
