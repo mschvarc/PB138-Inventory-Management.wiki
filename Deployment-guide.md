@@ -18,3 +18,5 @@ Manual deployment:
 6. Open http://localhost:8080/
 7. Verify http://localhost:8080/services/ works by showing a list of all SOAP services
 
+In either case, modify Tomcat/webapps/ROOT/WEB-INF/emailconfig.xml to setup email sending
+
