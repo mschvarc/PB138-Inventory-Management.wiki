@@ -13,7 +13,8 @@ Manual deployment:
 1. Download [Apache Tomcat Core ZIP](http://tomcat.apache.org/download-90.cgi)
 2. Extract the ZIP
 3. Run `mvn clean install` on PB138-Inventory-Management
-4. Copy web/target/inventory-management-web.war to Tomcat/webapps
+4. Copy the content of web/target/inventory-management-web-1.0-SNAPSHOT/ to Tomcat/webapps/ROOT/
 5. Start Tomcat (tomcat/bin/startup)
 6. Open http://localhost:8080/
+7. Verify http://localhost:8080/services/ works by showing a list of all SOAP services
 
