@@ -1,6 +1,3 @@
-# Assigned Responsibilities:
-
-
 ## Jan Čech:
 * XML Importer
 * XML Exporter
